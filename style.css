@@ -1,138 +1,213 @@
 * {
     box-sizing: border-box;
+
+    margin: 0px;
+
+    padding: 0px;
+
 }
+
 
 
 /* Nav Bar */
 
 .navbar {
 
-    padding: 20px;
+    position: sticky;
+
+    top:0;
+
+    z-index: 6;
 
     display: none;
 
-    grid-template-columns: 6fr 4fr 1fr;
+    justify-content: space-between;
 
     align-items: center;
 
-    margin: 0;
+    flex-wrap: wrap;
 
+    padding: 30px;
+
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+
+    background: linear-gradient(to right, rgb(35, 35, 216), rgb(22, 162, 218), rgb(13, 126, 240), rgb(192, 18, 192));
 }
 
-.navbar header {
-
-    padding-left: 10px;
-}
-
-.nav-header {
+.navbar .profile-logo {
 
     display: flex;
 
-    padding: 10px;
+    justify-content: center;
 
-    border-radius: 13px;
+    align-items: center;
 
-    font-size: 20px;
+    flex-wrap: nowrap;
 
-    background: black;
+    height: 40px;
 
-    width: fit-content;
+    gap: 20px;
+
+    border-radius: 50px;
 
     color: white;
 
+    font-family: Lemon;
+
 }
 
-.nav-header b {
+.profile-logo img {
 
-    padding: 5px;
+    border-radius: 50px;
+}
+
+.navbar .search-bar {
+
+    display: flex;
+
+    background: rgba(235, 234, 234, 0.433);
+
+    padding: 5px 5px 5px 15px;
+
+    align-items: center;
+
+    flex-wrap: nowrap;
+
+    gap: 10px;
+
+    border-radius: 50px;
+}
+
+.search-bar input {
+
+    height: 40px;
+
+    width: 280px;
+
+    border: none;
+
+    outline: none;
+
+    background: none;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    padding: 0px 10px 0px 10px;
+
+}
+
+.search-bar input::placeholder {
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 700;
 }
 
 .nav-container {
 
     display: flex;
 
-    justify-content: space-around;
+    justify-content: space-between;
 
-    align-items: center;
+    flex-wrap: wrap;
 
-    background: #000;
+    background: rgba(250, 248, 248, 0.096);
 
-    border-radius: 13px;
+    gap: 50px;
 
-    padding: 12px;
+    padding: 8px;
 
-    box-shadow: rgba(218, 217, 217, 0.986) 0px 14px 28px, rgba(220, 218, 218, 0.827) 0px 10px 10px;
-
-}
-
-.nav-container:hover {
-
-    box-shadow: rgba(45, 5, 205, 0.978) 0px 5px 15px;
+    border-radius: 40px;
 }
 
 .nav-container a {
 
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-
-    text-decoration-line: none;
+    text-decoration: none;
 
     color: white;
 
-    font-size: 23px;
+    font-size: 20px;
 
-    border-radius: 5px;
+    padding: 10px 15px 10px 15px;
 
-    padding: 5px;
+    border-radius: 30px;
 
-    transition: all 1s ease;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .nav-container a:hover {
 
-    background-color: white;
+    background-color: black;
 
-    color: black;
-
+    color: white;
 }
 
-.navbar img {
+.navbar .theme-change {
 
-    align-self: center;
+    display: flex;
 
-    justify-self: end;
+    justify-content: space-between;
 
+    align-items: center;
+
+    flex-wrap: nowrap;
+
+    background: rgba(250, 248, 248, 0.096);
+
+    gap: 10px;
+
+    height: 50px;
+
+    padding: 5px 10px;
+
+    border-radius: 30px;
 }
 
-.navbar img:hover {
+.theme-change img {
 
-    transform: scale(1.1);
+    padding: 5px 15px;
+
+    border-radius: 30px;
 }
+
+.theme-change img:hover {
+
+    background: white;
+}
+
+
+
 
 /*loading */
 .loding {
 
-
-    height: 250px;
-
-    width: 300px;
-
-    background: gray;
-
-    justify-self: center;
-
-    position: fixed;
-
-    align-self: center;
-
-    align-items: center;
-
     display: none;
+
+    flex-direction: column;
 
     justify-content: center;
 
-    z-index: 5;
+    align-items: center;
 
-    margin-top: 50%;
+    gap: 40px;
+
+    color: white;
+
+    height: 100%;
+
+    width: 100%;
+
+    background: rgba(3, 3, 3, 0.663);
+
+    position: fixed;
+
+    z-index: 10;
 }
 
 .round1 {
@@ -141,11 +216,11 @@
 
     width: 80px;
 
-    border: 10px solid red;
+    border: 8px solid rgba(0, 0, 0, 0);
 
     border-radius: 50px;
 
-    border-top: 10px solid #0f3d6e;
+    border-top: 8px solid white;
 
     animation: spin 1s linear infinite;
 }
@@ -153,6 +228,7 @@
 @keyframes spin {
     100% {
         transform: rotate(360deg);
+
     }
 }
 
@@ -174,6 +250,8 @@
 
     align-items: center;
 
+    background: linear-gradient(to right, rgb(35, 35, 216), rgb(22, 162, 218), rgb(13, 126, 240), rgb(192, 18, 192));
+
 }
 
 .login-container {
@@ -184,9 +262,9 @@
 
     grid-template-columns: 1fr 1fr;
 
-    height: 600px;
+    height: 500px;
 
-    width: 1000px;
+    width: 950px;
 
     background: white;
 
@@ -199,9 +277,9 @@
 
 .login-container video {
 
-    height: 580px;
+    height: 480px;
 
-    width: 500px;
+    width: 450px;
 
     object-fit: cover;
 
@@ -211,13 +289,9 @@
 
 .login-container .loginform {
 
-    background: ;
-
     display: flex;
 
     flex-direction: column;
-
-    justify-content: ;
 
     align-items: center;
 
@@ -266,7 +340,7 @@
 
     width: 100%;
 
-    background: black;
+    background: rgb(8, 60, 230);
 
     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 
@@ -283,97 +357,100 @@
 
 .loginform button:hover {
 
-    transform: scale(0.97);
+    transform: scale(0.99);
 }
 
-/*homePage Section */
-.homePage {
 
-    display: none;
+/* home section*/
+.homepage-section{
 
-    justify-content: space-around;
+    display: flex;
 
     align-items: center;
 
-    height: 80vh;
+    top: 0px;
+
+    left: -4500px;
 
     padding: 20px;
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    overflow-y: auto;
+
+    scrollbar-width:thin;
+
+    transition: all 0.9s ease;
+
 }
 
-.homePage .idCardNavigate {
+.homepage-container{
+
+    position: absolute;
+
+    top: 150px;
 
     display: flex;
 
-    align-items: center;
+    flex-wrap: wrap;
 
-    justify-content: space-around;
-
-    height: 150px;
-
-    width: 350px;
-
-    background: black;
-
-    font-size: 50px;
-
-    border-radius: 20px;
-
-    color: white;
-}
-
-.homePage img {
-
-    height: 50px;
-}
-
-.homePage .kbReducerNavigate {
-
-    display: flex;
-
-    justify-content: space-around;
+    justify-content: space-evenly;
 
     align-items: center;
 
-    height: 150px;
+    gap: 50px;
 
-    width: 430px;
+    padding-top: 10px;
 
-    background: black;
+    overflow-y: auto;
+    
+}
+.homepage-section img{
 
-    font-size: 50px;
+    border-radius: 10px;
 
-    border-radius: 20px;
+    transition: all 0.2s linear;
 
-    color: white;
+    height: ;
 }
 
-.homePage section:hover {
+.homepage-section img:hover{
 
-    box-shadow: rgba(221, 3, 245, 0.927) 0px 54px 55px, rgba(18, 106, 247, 0.916) 0px -12px 30px, rgba(6, 55, 233, 0.988) 0px 4px 6px, rgba(3, 7, 200, 0.999) 0px 12px 13px, rgba(42, 39, 255, 0.949) 0px -3px 5px;
+    transform: scale(1.2);
 }
 
 /* IdCard Page*/
 
 .idCardPage {
 
-    display: none;
+    display: flex;
 
-    grid-template-columns: 6fr 1fr;
+    flex-direction: column;
 
-    height: 80vh;
+    padding: 20px;
+
+    margin: 30px;
+
 }
 
 .input-section {
 
     display: flex;
 
-    justify-content: space-around;
+    justify-content: space-evenly;
 
-    align-self: center;
+    padding: 20px;
 
-    flex-wrap: wrap;
+    position: relative;
 
-    padding-top: 30px;
+    top: -600px;
+
+    transition: all 0.5s linear;
+
 }
 
 .panel {
@@ -392,9 +469,11 @@
 
     border-radius: 10px;
 
-    align-self: center;
-
     justify-content: space-around;
+
+    justify-self: center;
+
+    align-self: center;
 
     padding: 5px;
 }
@@ -413,7 +492,7 @@
 
     border: none;
 
-    background: #111;
+    background: rgb(9, 80, 212);
 
     color: white;
 }
@@ -445,46 +524,141 @@
     padding: 5px;
 }
 
-.adress-color-opIcon {
+/* idCardPage Button*/
+.idCardPage-btn-section {
+
+    margin: 40px;
 
     display: flex;
 
-    justify-self: end;
+    align-self: center;
+
+    gap: 50px;
+
+    padding: 20px;
+
+    position: relative;
+
+    top: -600px;
+
+    transition: all 0.5s linear;
+}
+
+.idCardPage-btn-section button {
+
+    background: black;
+
+    color: white;
+
+    height: 50px;
+
+    width: 300px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 8px;
+}
+
+.adress-color-opIcon {
+
+    position: absolute;
+
+    top: -600px;
+
+    left: 20px;
+
+    transition: all 0.5s linear;
+
+    background: white;
+
+    padding: 9px;
+
+    border-radius: 100%;
+
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.adress-color-opIcon:hover{
+
+    transform: scale(1);
+
+    
 }
 
 /*idCard Menu -section*/
 
 .idCardMenu {
 
-    display: none;
+    padding: 116px 0px 0px 10px;
 
-    justify-self: center;
+    top: 0px;
 
-    padding: 35px;
+    left: -600px;
 
-    margin-top: 20px;
-
-}
-
-.idCardMenu .menu-inside {
-
-    display: grid;
-
-    grid-template-columns: 12fr 10fr 1fr;
+    display: flex;
 
     gap: 20px;
 
-    padding: 20px;
+    flex-direction: column;
+
+    position: absolute;
+
+    z-index: 1;
+
+    height: 100%;
+
+    width: 450px;
+
+    overflow-y: scroll;
+
+    scrollbar-width: none;
+
+    scroll-behavior: smooth;
+
+    overflow-x: hidden;
+
+    background: white;
+
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+
+    transition: all 0.5s linear;
+}
+
+.address-close-icon {
+
+    position: sticky;
+
+    top: 0px;
+
+    padding: 10px 5px;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: end;
+}
+
+
+.idCardMenu .menu-inside {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    width: 100%;
+
+    padding: 5px 30px;
 
     border-radius: 10px;
 
-    width: 700px;
-
-    height: 500px;
-
-    background: black;
-
-    color: white;
+    color: black;
 }
 
 .menu-inside .address-details {
@@ -494,6 +668,12 @@
     flex-direction: column;
 
     justify-content: space-around;
+
+    border: 1px solid gray;
+
+    padding: 10px;
+
+    border-radius: 10px;
 }
 
 .address-details label {
@@ -503,6 +683,8 @@
     flex-direction: column;
 
     gap: 10px;
+
+    padding: 10px;
 }
 
 .address-details input {
@@ -513,9 +695,12 @@
 
     border-radius: 5px;
 
-    border: none;
+    border: 1px solid gray;
+
+    padding: 5px;
 
     outline: none;
+
 }
 
 .menu-inside .colour-details {
@@ -525,6 +710,13 @@
     flex-direction: column;
 
     justify-content: space-around;
+
+    padding: 10px;
+
+    border: 1px solid gray;
+
+    border-radius: 10px;
+
 }
 
 .colour-details label {
@@ -534,6 +726,8 @@
     flex-direction: column;
 
     gap: 10px;
+
+    padding: 10px;
 
 }
 
@@ -550,80 +744,60 @@
     outline: none;
 }
 
-
-
-/* footer Section*/
-
-.btn-container {
-
-    display: none;
-
-    position: fixed;
-
-    z-index: 5;
-
-    bottom: 50px;
-
-    justify-self: center;
-
-    gap: 100px;
-
-    flex-wrap: wrap;
-}
-
-.btn-container button {
-
-    width: 300px;
-
-    height: 58px;
-
-    border-radius: 10px;
-
-    outline: none;
-
-    border: none;
-
-    cursor: pointer;
-
-    font-size: 15px;
-
-    font-weight: bold;
-
-    transition: transform 0.4s ease;
-
-}
-
-.generate-btn {
-
-    background: black;
-
-    color: white;
-}
-
-.clear-btn {
-
-    background: black;
-
-    color: white;
-
-}
-
-.btn-container .pdf-btn {
-
-    display: none;
-
-    background: black;
-
-    color: white;
-
-}
-
 /*IdCardPage2 */
 .idCardPage2 {
 
     display: none;
 
-    margin-top: 10px;
+    position: absolute;
+
+    height: 100%;
+
+    width: 100%;
+}
+
+.idCardPage2Btn {
+
+    position: sticky;
+
+    top: 0px;
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 0fr 0fr;
+
+    height: 50px;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0px 20px 0px 20px;
+
+    gap: 30px;
+
+    z-index: 3;
+
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+
+}
+
+.idCardPage2Btn img{
+
+    height: 35px;
+
+    width: 35px;
+
+    border-radius: 50%;
+
+    padding: 5px;
+}
+
+.idCardPage2Btn img:hover{
+
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
 }
 
 .cards-container {
@@ -642,7 +816,7 @@
 
     height: auto;
 
-    width: auto;
+    width: 100%;
 
     margin: 5px auto;
 }
@@ -660,8 +834,6 @@
     margin: 20px auto;
 
     padding: 5.875mm 13.5mm;
-
-    background: white;
 
     display: grid;
 
@@ -1046,6 +1218,145 @@
 
 }
 
+/* Img kb-Reducer Section */
+
+.kb-reducer-container {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 50px;
+
+    flex-direction: column;
+
+    justify-self: center;
+
+    justify-content: center;
+
+    max-width: 700px;
+
+    margin: 20px;
+
+    position: absolute;
+
+    top: -600px;
+
+    transition: all 0.5s linear;
+}
+
+.kb-reducer-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.kb-reducer-container .box {
+    background: #000;
+    color: #fff;
+    padding: 35px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.kb-reducer-container input {
+    margin-top: 50px;
+    max-width: 100%;
+}
+
+.kb-reducer-container .info {
+    margin-top: 20px;
+    line-height: 1.7;
+    font-size: 15px;
+    color: #ddd;
+}
+
+.kb-reducer-container #status {
+    text-align: center;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.kb-reducer-container .progress {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.kb-reducer-container #progressBar {
+    width: 0%;
+    height: 100%;
+    background: #198754;
+    transition: width 0.2s;
+}
+
+.kb-reducer-container button {
+    display: block;
+    margin: 25px auto;
+    width: 250px;
+    height: 50px;
+    border: 0;
+    border-radius: 8px;
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.kb-reducer-container button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+.kb-reducer-container .results {
+    display: none;
+
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-x: auto;
+    overflow-y: auto;
+    height: 10px;
+    width: 100%;
+}
+
+.kb-reducer-container table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+
+}
+
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background: #eee;
+}
+
+.green {
+    color: green;
+    font-weight: bold;
+}
+
+.blue {
+    color: #0066cc;
+    font-weight: bold;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+}
+
 /* =====================================================
    RESPONSIVE LAYOUT
    Desktop styles above are intentionally left unchanged.
@@ -1053,21 +1364,81 @@
 ===================================================== */
 
 @media screen and (max-width: 900px) {
-    .navbar {
+
+    .navbar{
+
+        
+        display: flex;
+
+        flex-direction: column;
+
+        flex-wrap: wrap;
+
         width: 100%;
+
+        height: 100%;
+
+        background: white;
+
+        
+        
+
     }
 
-    .navbar ul {
-        justify-content: center;
-        gap: clamp(16px, 4vw, 40px);
-        margin: 10px;
-        padding: 18px;
+    .nav-container{
+
+        display: flex;
+
+        flex-direction: column;
+
+        position: absolute;
+
+        top: 0px;
+
+        left: 0px;
+
+        border-radius: 0px;
+
+        width: 200px;
+
+        background: white;
+
+        padding: 20px;
+
+        height: ;
+
     }
 
-    /* The desktop navigation indicator uses fixed pixel positions. */
-    .toggle {
-        display: none !important;
+    .nav-container a{
+
+        color: #000;
     }
+
+    #profile-logo{
+
+        display: none;
+    }
+
+    .search-bar{
+
+        width: 80% auto;
+        
+    }
+
+    .theme-change{
+
+        display: none;
+    }
+
+    .homepage-container{
+
+        display: flex;
+
+        justify-content: space-evenly;
+
+    }
+
+
 
     .idCardPage {
         grid-template-columns: minmax(0, 1fr);
@@ -1110,21 +1481,7 @@
 }
 
 @media screen and (max-width: 600px) {
-    .navbar {
 
-        justify-content: center;
-
-        padding: 0;
-    }
-
-    .navbar ul {
-
-        width: 100%;
-    }
-
-    .navbar a {
-        font-size: 16px;
-    }
 
     .panel {
         height: auto;

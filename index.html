@@ -9,11 +9,15 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Workforce IdCard</title>
+    <title>New</title>
 
     <link rel="icon" type="image/jpeg" href="id logo.png">
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Sofadi+One&display=swap" rel="stylesheet">
 
 
     <!-- Excel -->
@@ -27,56 +31,51 @@
     <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/docx@9.5.1/build/index.umd.js"></script>
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
 </head>
 
 <body>
 
+    <div class="loding">
+
+        <div class="round1"></div>
+        <b>Please Wait...</b>
+
+    </div>
+
     <nav class="navbar">
 
-        <header>
-            <div class="nav-header">
-                <b class="header">HomePage</b>
-            </div>
-        </header>
-
-        <div class="nav-container">
-            <a href="#" class="home">Home</a>
-            <a href="#" class="about">About</a>
-            <a href="#" class="logoff">LogOff</a>
+        <div class="profile-logo">
+            <img src="logo.jpg" alt="" id="profile-logo" height="70px">
         </div>
 
-        <img src="asset/settings.png" height="30px">
+        <div class="search-bar">
+            <img src="asset/Search.png" height="20px">
+            <input placeholder="Search" class="search-input" type="search">
+        </div>
+
+        <div class="nav-container">
+
+            <a href="#" class="home">Home</a>
+            <a href="#" class="idCard">IdCard</a>
+            <a href="#" class="kbReducer">KbReducer</a>
+            <a href="#" class="appllication">Application</a>
+            <a href="#" class="about">About</a>
+            <a href="#" class="logoff">Log Off</a>
+        </div>
+
+        <div class="theme-change">
+
+            <img class="light-theme" src="asset/summer.png" alt="" height="33px">
+            <img class="dark-theme" src="asset/moon.png" alt="" height="33">
+
+        </div>
 
     </nav>
 
 
-
     <main>
-
-        <section class="loding">
-
-            <div class="round1"></div>
-            <div class="round2"></div>
-
-        </section>
-
-        <section class="homePage">
-
-            <section class="idCardNavigate">
-
-                <b>IdCard</b>
-                <img src="asset/right-arrow.png" class="idCardPageBtn">
-
-            </section>
-
-            <section class="kbReducerNavigate">
-
-                <b>kbReducer</b>
-                <img src="asset/right-arrow.png" class="kbReducerPageBtn">
-
-            </section>
-
-        </section>
 
         <!-- Login Section -->
         <section class="login-section">
@@ -104,12 +103,162 @@
 
         </section>
 
+        <!-- Home Page-->
+
+        <section class="homepage-section">
+            <section class="homepage-container">
+
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random2/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random3/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random4/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random5/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random6/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random7/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random8/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random9/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random10/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random11/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random12/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random13/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random14/"> </a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random15/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random16/"> </a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random17/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random18/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random19/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random20/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random21/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random22/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random23/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random24/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random25/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random26/"> </a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random27/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random28/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random29/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random30/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random31/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random32/"> </a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random33/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random34/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random35/"></a>
+                <a href="https://unsplash.com/"><img src="https://picsum.photos/500/300?random36/"></a>
+
+            </section>
+        </section>
+
 
         <!--IdCard Page-->
 
         <section class="idCardPage">
+
+            <div class="adress-color-opIcon">
+                <img src="asset/menu.png" class="openMenuIcon" height="40px">
+            </div>
+
+            <!---- IdCard Menu Section-->
+            <div class="idCardMenu">
+
+                <div class="address-close-icon">
+                    <img class="address-close-img" src="asset/close.png" height="25px">
+                </div>
+
+                <div class="menu-inside">
+
+                    <section class="address-details">
+
+
+                        <h2>
+                            * Company Address
+                        </h2>
+
+
+                        <label>
+
+                            Company Name
+
+                            <input id="companyName" value="APEX COCO AND SOLAR ENERGY LIMITED">
+
+                        </label>
+
+
+                        <label>
+
+                            Address Line 1
+
+                            <input id="address1" value="Factory: 70-1, Devanallur, Chellampalayam Post,">
+
+                        </label>
+
+
+                        <label>
+
+                            Address Line 2
+
+                            <input id="address2" value="Dharapuram TK, Tirupur District - 638 672">
+
+                        </label>
+
+
+                        <label>
+
+                            Address Line 3
+
+                            <input id="address3" value="Tamil Nadu, India.">
+
+                        </label>
+
+                    </section>
+
+                    <!-- Design -->
+
+                    <section class="colour-details">
+
+                        <h2>
+                            * IdCard Colors
+                        </h2>
+
+                        <label>
+
+                            DayScholar
+
+                            <input class="color-code-div" style="background-color: #adc086">
+
+                        </label>
+
+                        <label>
+
+                            Hosteller
+
+                            <input class="color-code-div" style="background-color: #a2cbd6">
+
+                        </label>
+
+                        <label>
+
+                            LabourShed 1
+
+                            <input class="color-code-div" style="background-color: #f3f33d">
+
+                        </label>
+
+                        <label>
+
+                            LabourShed 2
+
+                            <input class="color-code-div" style="background-color: #c3add8">
+
+                        </label>
+
+                    </section>
+
+                </div>
+
+            </div>
+
             <!---- IdCard Input Section-->
-            <section class="input-section">
+            <div class="input-section">
 
                 <section class="panel" id="panel1">
 
@@ -169,112 +318,37 @@
 
                 </section>
 
-            </section>
-            <section class="adress-color-opIcon">
-                <img src="asset/menuBlack.png" class="openMenuIcon" height="25px">
-            </section>
+            </div>
+
+            <!--Button Section-->
+            <div class="idCardPage-btn-section">
+
+                <button id="generateBtn" class="generate-btn">
+
+                    Generate ID Cards
+
+                </button>
+
+                <button id="clearBtn" class="clear-btn">
+
+                    Clear
+
+                </button>
+
+            </div>
 
         </section>
 
-        <!---- IdCard Menu Section-->
-        <section class="idCardMenu">
-
-            <section class="menu-inside">
-
-                <section class="address-details">
-
-
-                    <h2>
-                        * Company Address
-                    </h2>
-
-
-                    <label>
-
-                        Company Name
-
-                        <input id="companyName" value="APEX COCO AND SOLAR ENERGY LIMITED">
-
-                    </label>
-
-
-                    <label>
-
-                        Address Line 1
-
-                        <input id="address1" value="Factory: 70-1, Devanallur, Chellampalayam Post,">
-
-                    </label>
-
-
-                    <label>
-
-                        Address Line 2
-
-                        <input id="address2" value="Dharapuram TK, Tirupur District - 638 672">
-
-                    </label>
-
-
-                    <label>
-
-                        Address Line 3
-
-                        <input id="address3" value="Tamil Nadu, India.">
-
-                    </label>
-
-                </section>
-
-                <!-- Design -->
-
-                <section class="colour-details">
-
-                    <h2>
-                        * IdCard Colors
-                    </h2>
-
-                    <label>
-
-                        DayScholar
-
-                        <input class="color-code-div" style="background-color: #adc086">
-
-                    </label>
-
-                    <label>
-
-                        Hosteller
-
-                        <input class="color-code-div" style="background-color: #a2cbd6">
-
-                    </label>
-
-                    <label>
-
-                        LabourShed 1
-
-                        <input class="color-code-div" style="background-color: #f3f33d">
-
-                    </label>
-
-                    <label>
-
-                        LabourShed 2
-
-                        <input class="color-code-div" style="background-color: #c3add8">
-
-                    </label>
-
-                </section>
-
-                <img src="asset/close.png   " class="closeMenuIcon" height="20px">
-
-            </section>
-
-        </section>
 
         <section class="idCardPage2">
+
+            <div class="idCardPage2Btn">
+
+                <img src="asset/left-arrow.png" height="25px" id="backBtn" class="back-arrowBtn">
+                <img src="asset/download (1).png" height="25px" id="pdfBtn" class="pdf-btn">
+                <img src="asset/close.png" height="25px" id="closeBar" class="close-bar">
+
+            </div>
 
             <!--A4 CARDS CONTAINER-->
 
@@ -471,34 +545,60 @@
 
         </section>
 
+        <section class="kb-reducer-container">
+
+            <h1>Image KB Reducer</h1>
+
+            <div class="box">
+
+                <div>
+                    <strong>Select Image Folder</strong>
+                </div>
+
+                <input type="file" id="fileInput" webkitdirectory multiple accept="image/*">
+
+                <div class="info">
+
+
+                </div>
+
+            </div>
+
+            <div id="status">
+                Select a folder
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="results">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>File</th>
+                            <th>Original</th>
+                            <th>Output</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="resultBody"></tbody>
+
+                </table>
+
+            </div>
+
+            <button id="downloadBtn" disabled>
+                Download ZIP
+            </button>
+
+        </section>
+
+
     </main>
-
-    <!---- IdCard Button Section-->
-    <footer class="btn-section">
-
-        <div class="btn-container" id="btn-container">
-
-            <button id="generateBtn" class="generate-btn">
-
-                Generate ID Cards
-
-            </button>
-
-            <button id="pdfBtn" class="pdf-btn">
-
-                Generate PDF
-
-            </button>
-
-            <button id="clearBtn" class="clear-btn">
-
-                Clear
-
-            </button>
-
-        </div>
-
-    </footer>
 
 
 

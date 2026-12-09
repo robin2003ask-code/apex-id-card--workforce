@@ -1,11 +1,12 @@
-const header = document.querySelector(".header");
-
-//const round1 = document.querySelector(".loding");
+const loadingOverlay = document.querySelector(".loding");
 //login Select
 
 const loginSection = document.querySelector(".login-section");
 
+const loginContainer = document.querySelector(".login-container");
+
 const loginHeading = document.querySelector(".login-heading");
+
 
 const userName = document.querySelector(".userNameInput");
 const password = document.querySelector(".userPassword");
@@ -29,9 +30,12 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
                 loginHeading.innerHTML = "Success";
 
                 setTimeout(() => {
+
                     loginSection.style.display = "none";
-                    navBar.style.display = "grid";  
-                    homePage.style.display = "flex";
+                    navBar.style.display = "flex";
+                    homepageSection.style = "left: 0px";
+                    navHome.style = "background: black; color: white";
+                    lightTheme.style = "background: white";
                     //round1.style.display = "none";
 
                 }, 1000)
@@ -61,97 +65,184 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
 })
 
+const body = document.querySelector("body");
+
+const lightTheme = document.querySelector(".light-theme");
+const darkTheme = document.querySelector(".dark-theme");
+
+darkTheme.addEventListener("click", () => {
+
+    lightTheme.style = "background: ;";
+    darkTheme.style = "background: white";
+
+    body.style = "background: linear-gradient(to right, rgb(35, 35, 216), rgb(22, 162, 218), rgb(13, 126, 240), rgb(192, 18, 192));";
 
 
-//nav
+});
+
+lightTheme.addEventListener("click", () => {
+
+    lightTheme.style = "background: white;";
+    darkTheme.style = "background: ";
+
+    body.style = "background: ;";
+
+});
+
+
+//homepage sction
+const homepageSection = document.querySelector(".homepage-section");
+
+//navbar section
 const navBar = document.querySelector("nav");
 
-//Home Section
+const navHome = document.querySelector(".home");
 
-const home = document.querySelector(".home").addEventListener("click", () => {
+navHome.addEventListener("click", () => {
 
-    homePage.style.display = "flex";
-    header.innerHTML = "Home Page";
+    homepageSection.style = "left: 0px";
 
-    idCardPage.style = "display: none";
-    btnContainer.style = "display: none";
+    navHome.style = "background: black ; color: white";
+    navIdCard.style = "background: ; color: ";
+    navKbReducer.style = "background: ; color: ";
+    navAppllication.style = "background: ; color: ";
+    navAbout.style = "background: ; color: ";
 
+    inputSection.style = "top: -600px";
+    idCardPageBtnSection.style = "top: -600px";
+    idCardMenuOpenIcon.style = "top: -600px";
+    idCardMenu.style = "left: -600px";
+    kbReducerContainer.style = "top : -600px";
 })
 
-const homePage = document.querySelector(".homePage");
+const navIdCard = document.querySelector(".idCard");
 
-const idCardPageBtn = document.querySelector(".idCardPageBtn").addEventListener("click", () => {
+navIdCard.addEventListener("click", () => {
 
-    header.innerHTML = "IdCard Page";
-    homePage.style.display = "none";
+    homepageSection.style = "left: -4500px";
 
-    idCardPage.style = "display: grid";
-    btnContainer.style = "display: flex";
+    navIdCard.style = "background: black; color: white";
+    navHome.style = "background: ; color: ;";
+    navKbReducer.style = "background: ; color: ";
+    navAppllication.style = "background: ; color: ";
+    navAbout.style = "background: ; color: ";
+
+    inputSection.style = "top: 50px";
+    idCardPageBtnSection.style = "top: 100px"
+    idCardMenuOpenIcon.style = "top: 138px";
+    kbReducerContainer.style = "top : -600px";
 })
 
-const KbReducerPagebtn = document.querySelector(".kbReducerPageBtn").addEventListener("click", () => {
+const navKbReducer = document.querySelector(".kbReducer");
 
-    alert("")
+navKbReducer.addEventListener("click", () => {
+
+    homepageSection.style = "left: -4500px";
+
+    navKbReducer.style = "background: black; color: white";
+    navIdCard.style = "background: ; color: ";
+    navHome.style = "background: none; color: ";
+    navAppllication.style = "background: ; color: ";
+    navAbout.style = "background: ; color: ";
+
+    inputSection.style = "top: -600px";
+    idCardPageBtnSection.style = "top: -600px";
+    idCardMenuOpenIcon.style = "top: -600px";
+    idCardMenu.style = "left: -600px";
+    kbReducerContainer.style = "top : 100px";
 })
 
-//adress color section
-const openMenuIcon = document.querySelector(".adress-color-opIcon");
+const navAppllication = document.querySelector(".appllication");
 
-const idCardMenu = document.querySelector(".idCardMenu");
+navAppllication.addEventListener("click", () => {
 
-openMenuIcon.addEventListener("click", () => {
+    alert("This feature will be available soon");
 
-    btnContainer.style.display = "none";
-    idCardPage.style.display = "none";
-    idCardMenu.style.display = "flex";
+    homepageSection.style = "left: -4500px";
+
+    navAppllication.style = "background: black; color: white";
+    navKbReducer.style = "background: ; color: ";
+    navIdCard.style = "background: ; color: ";
+    navHome.style = "background: none; color: ";
+    navAbout.style = "background: ; color: ";
+
+    inputSection.style = "top: -600px";
+    idCardPageBtnSection.style = "top: -600px";
+    idCardMenuOpenIcon.style = "top: -600px";
+    idCardMenu.style = "left: -600px";
+    kbReducerContainer.style = "top : -600px";
 })
 
-// About Section
-const about = document.querySelector(".about")
-about.addEventListener("click", () => {
+const navAbout = document.querySelector(".about");
 
-    header.innerHTML = "About Page";
-    homePage.style.display = "none";
-    idCardMenu.style.display = "none";
-    idCardPage.style = "display: none";
-    btnContainer.style = "display: none";
+navAbout.addEventListener("click", () => {
+    alert("This feature will be available soon");
+
+    homepageSection.style = "left: -4500px";
+
+    navAbout.style = "background: black; color: white";
+    navAppllication.style = "background: ; color: ";
+    navKbReducer.style = "background: ; color: ";
+    navIdCard.style = "background: ; color: ";
+    navHome.style = "background: none; color: ";
+
+    inputSection.style = "top: -600px";
+    idCardPageBtnSection.style = "top: -600px";
+    idCardMenuOpenIcon.style = "top: -600px";
+    idCardMenu.style = "left: -600px";
+    kbReducerContainer.style = "top : -600px";
 })
 
-// LoggOff Section
-const logOff = document.querySelector(".logoff").addEventListener("click", () => {
+const navLogoff = document.querySelector(".logoff");
 
-    loginSection.style = "display: flex";
+navLogoff.addEventListener("click", () => {
+
+    homepageSection.style = "left: -4500px";
+
+    darkTheme.style = "background: ;";
+
+    navAbout.style = "background: ; color: ";
+    navAppllication.style = "background: ; color: ";
+    navKbReducer.style = "background: ; color: ";
+    navIdCard.style = "background: ; color: ";
+    navHome.style = "background: none; color: ";
+
+    inputSection.style = "top: -600px";
+    idCardPageBtnSection.style = "top: -600px";
+    idCardMenuOpenIcon.style = "top: -600px";
+    idCardMenu.style = "left: -600px";
+
+    loginSection.style.display = "flex";
+
+    navBar.style.display = "none";
+    kbReducerContainer.style = "top : -600px";
 
     userName.value = "";
     password.value = "";
-    loginHeading.innerHTML = "Hello!"
-
-    homePage.style.display = "none";
-
-    navBar.style = "display: none";
-
-    idCardPage.style = "display: none";
-    btnContainer.style = "display: none";
-
 })
 
+//id Card page
+const inputSection = document.querySelector(".input-section");
+const idCardPageBtnSection = document.querySelector(".idCardPage-btn-section");
 
-// idCard page
-const idCardPage = document.querySelector(".idCardPage");
+//idCard Page Menu Section
+const idCardMenu = document.querySelector(".idCardMenu");
+const idCardMenuOpenIcon = document.querySelector(".adress-color-opIcon");
+const idCardMenuCloseIcon = document.querySelector(".address-close-icon");
 
-//Id Card other details  Section
+idCardMenuOpenIcon.addEventListener("click", () => {
 
-const colseMenu = document.querySelector(".closeMenuIcon")
-
-colseMenu.addEventListener("click", () => {
-
-    idCardMenu.style = "transition: all 1s ease; display: none";
-
-    idCardPage.style = "display: grid";
-
-    btnContainer.style.display = "flex";
-
+    idCardMenu.style = "left: 0px";
 })
+
+idCardMenuCloseIcon.addEventListener("click", () => {
+
+    idCardMenu.style = "left: -600px";
+})
+
+// img Kb Reducer Section
+
+const kbReducerContainer = document.querySelector(".kb-reducer-container");
 
 
 // =========================================
@@ -164,11 +255,11 @@ const photoFiles = document.getElementById("photoFiles");
 const excelStatus = document.getElementById("excelStatus");
 const photoStatus = document.getElementById("photoStatus");
 
-const btnContainer = document.getElementById("btn-container");
-
 const generateBtn = document.getElementById("generateBtn");
 const pdfBtn = document.getElementById("pdfBtn");
 const clearBtn = document.getElementById("clearBtn");
+const closeBar = document.getElementById("closeBar");
+const backBtn = document.getElementById("backBtn");
 
 const cardsContainer = document.getElementById("cardsContainer");
 const cardTemplate = document.querySelector(".card-template");
@@ -181,6 +272,7 @@ const address3 = document.getElementById("address3");
 
 const headerColor = document.getElementById("headerColor");
 
+const idCardPage = document.querySelector(".idCardPage");
 const idCardPage2 = document.querySelector(".idCardPage2");
 
 
@@ -416,14 +508,10 @@ generateBtn.addEventListener("click", function () {
     }
 
     // Hide input page
-    generateBtn.style = "display: none";
-    pdfBtn.style.display = "block";
 
+    navBar.style = "display : none";
     idCardPage.style.display = "none";
-    idCardPage2.style.display = "flex";
-
-    navBar.style.display = "none";
-    btnContainer.style = "display: flex";
+    idCardPage2.style.display = "grid";
 
     // Show cards
     cardsContainer.classList.add("active");
@@ -711,7 +799,9 @@ async function waitForExportImages(container) {
 
 pdfBtn.addEventListener("click", async function () {
 
+
     const pages = document.querySelectorAll(".a4-page");
+    loadingOverlay.style.display = "flex";
 
     if (pages.length === 0) {
         alert("Please generate ID cards first.");
@@ -763,6 +853,7 @@ pdfBtn.addEventListener("click", async function () {
     }
 
     pdf.save("Employee-ID-Cards-A4.pdf");
+    loadingOverlay.style.display = "none";
 });
 
 
@@ -784,14 +875,728 @@ clearBtn.addEventListener("click", function () {
     cardsContainer.innerHTML = "";
 
     cardsContainer.classList.remove("active");
+});
 
-    idCardPage.style.display = "grid";
+closeBar.addEventListener("click", function () {
+
+    cardsContainer.innerHTML = "";
+
+    cardsContainer.classList.remove("active");
+
+    idCardPage.style.display = "flex";
     idCardPage2.style.display = "none";
 
-
-    generateBtn.style = "display:";
-    btnContainer.style = "bottom: ;display: flex";
-    pdfBtn.style.display = "none";
-    navBar.style.display = "grid";
+    navBar.style.display = "flex";
 
 });
+
+backBtn.addEventListener("click", function () {
+
+    idCardPage.style.display = "flex";
+    idCardPage2.style.display = "none";
+
+    navBar.style.display = "flex";
+
+});
+
+//Img Kb reducer
+const MAX_SIZE = 95 * 1024;
+const TARGET_SIZE = 92 * 1024;
+
+const fileInput =
+    document.getElementById("fileInput");
+
+const statusText =
+    document.getElementById("status");
+
+const progressBar =
+    document.getElementById("progressBar");
+
+const resultBody =
+    document.getElementById("resultBody");
+
+const downloadBtn =
+    document.getElementById("downloadBtn");
+
+
+let zip = null;
+
+
+/* =========================================
+   FORMAT SIZE
+========================================= */
+
+function kb(bytes) {
+
+    return (
+        bytes / 1024
+    ).toFixed(1) + " KB";
+
+}
+
+
+/* =========================================
+   CHECK IMAGE
+========================================= */
+
+function isImage(file) {
+
+    return file.type.startsWith("image/");
+
+}
+
+
+/* =========================================
+   LOAD IMAGE
+========================================= */
+
+function loadImage(file) {
+
+    return new Promise((resolve, reject) => {
+
+        const url =
+            URL.createObjectURL(file);
+
+        const img =
+            new Image();
+
+        img.onload = function () {
+
+            URL.revokeObjectURL(url);
+
+            resolve(img);
+
+        };
+
+        img.onerror = function () {
+
+            URL.revokeObjectURL(url);
+
+            reject(
+                new Error("Image loading failed")
+            );
+
+        };
+
+        img.src = url;
+
+    });
+
+}
+
+
+/* =========================================
+   CANVAS TO JPEG
+========================================= */
+
+function makeJpeg(canvas, quality) {
+
+    return new Promise((resolve, reject) => {
+
+        canvas.toBlob(
+            function (blob) {
+
+                if (!blob) {
+
+                    reject(
+                        new Error(
+                            "Browser could not create JPEG"
+                        )
+                    );
+
+                    return;
+
+                }
+
+                resolve(blob);
+
+            },
+            "image/jpeg",
+            quality
+        );
+
+    });
+
+}
+
+
+/* =========================================
+   COMPRESS IMAGE
+========================================= */
+
+async function compressImage(file) {
+
+    const img =
+        await loadImage(file);
+
+
+    let width =
+        img.naturalWidth;
+
+    let height =
+        img.naturalHeight;
+
+
+    /*
+        First try original dimensions.
+    */
+
+    let canvas =
+        document.createElement("canvas");
+
+    let ctx =
+        canvas.getContext("2d");
+
+
+    canvas.width =
+        width;
+
+    canvas.height =
+        height;
+
+
+    ctx.fillStyle = "#ffffff";
+
+    ctx.fillRect(
+        0,
+        0,
+        width,
+        height
+    );
+
+
+    ctx.drawImage(
+        img,
+        0,
+        0,
+        width,
+        height
+    );
+
+
+    /*
+        Binary search JPEG quality.
+    */
+
+    let low = 0.05;
+    let high = 0.95;
+
+    let best = null;
+
+
+    for (let i = 0; i < 12; i++) {
+
+        const quality =
+            (low + high) / 2;
+
+        const blob =
+            await makeJpeg(
+                canvas,
+                quality
+            );
+
+
+        if (blob.size <= TARGET_SIZE) {
+
+            best = blob;
+
+            low = quality;
+
+        } else {
+
+            high = quality;
+
+        }
+
+    }
+
+
+    /*
+        If 92 KB achieved,
+        return it.
+    */
+
+    if (best) {
+
+        return best;
+
+    }
+
+
+    /*
+        If quality alone cannot make
+        it small enough, reduce dimensions.
+    */
+
+    let scale = 0.90;
+
+
+    for (let attempt = 0; attempt < 20; attempt++) {
+
+        width =
+            Math.max(
+                200,
+                Math.round(
+                    img.naturalWidth * scale
+                )
+            );
+
+
+        height =
+            Math.max(
+                200,
+                Math.round(
+                    img.naturalHeight * scale
+                )
+            );
+
+
+        canvas =
+            document.createElement("canvas");
+
+
+        canvas.width =
+            width;
+
+        canvas.height =
+            height;
+
+
+        ctx =
+            canvas.getContext("2d");
+
+
+        ctx.fillStyle =
+            "#ffffff";
+
+
+        ctx.fillRect(
+            0,
+            0,
+            width,
+            height
+        );
+
+
+        ctx.drawImage(
+            img,
+            0,
+            0,
+            width,
+            height
+        );
+
+
+        low = 0.05;
+        high = 0.95;
+        best = null;
+
+
+        for (let i = 0; i < 12; i++) {
+
+            const quality =
+                (low + high) / 2;
+
+            const blob =
+                await makeJpeg(
+                    canvas,
+                    quality
+                );
+
+
+            if (blob.size <= TARGET_SIZE) {
+
+                best = blob;
+
+                low = quality;
+
+            } else {
+
+                high = quality;
+
+            }
+
+        }
+
+
+        if (best) {
+
+            return best;
+
+        }
+
+
+        scale -= 0.05;
+
+    }
+
+
+    /*
+        Final emergency compression.
+    */
+
+    return await makeJpeg(
+        canvas,
+        0.20
+    );
+
+}
+
+
+/* =========================================
+   FILE NAME
+========================================= */
+
+function jpegName(name) {
+
+    const dot =
+        name.lastIndexOf(".");
+
+    if (dot === -1) {
+
+        return name + ".jpg";
+
+    }
+
+    return (
+        name.substring(0, dot) +
+        ".jpg"
+    );
+
+}
+
+
+/* =========================================
+   PROCESS FOLDER
+========================================= */
+
+fileInput.addEventListener(
+    "change",
+    async function () {
+
+        const files =
+            Array.from(
+                fileInput.files
+            ).filter(isImage);
+
+
+        if (files.length === 0) {
+
+            statusText.textContent =
+                "No images found.";
+
+            return;
+
+        }
+
+
+        /*
+            Check JSZip
+        */
+
+        if (typeof JSZip === "undefined") {
+
+            statusText.textContent =
+                "JSZip failed to load. Check internet connection.";
+
+            return;
+
+        }
+
+
+        zip =
+            new JSZip();
+
+
+        resultBody.innerHTML =
+            "";
+
+        progressBar.style.width =
+            "0%";
+
+
+        downloadBtn.disabled =
+            true;
+
+
+        let processed = 0;
+
+
+        statusText.textContent =
+            "Processing images...";
+
+
+        for (
+            let i = 0;
+            i < files.length;
+            i++
+        ) {
+
+            const file =
+                files[i];
+
+
+            try {
+
+                let outputBlob;
+
+                let outputName;
+
+                let result;
+
+
+                /*
+                =================================
+                95 KB OR BELOW
+                =================================
+                */
+
+                if (
+                    file.size <=
+                    MAX_SIZE
+                ) {
+
+                    outputBlob =
+                        file;
+
+                    outputName =
+                        file.name;
+
+                    result =
+                        "Unchanged";
+
+                }
+
+                /*
+                =================================
+                ABOVE 95 KB
+                =================================
+                */
+
+                else {
+
+                    outputBlob =
+                        await compressImage(
+                            file
+                        );
+
+                    outputName =
+                        jpegName(
+                            file.name
+                        );
+
+                    result =
+                        "Compressed";
+
+                }
+
+
+                /*
+                =================================
+                ADD TO ZIP
+                =================================
+                */
+
+                zip.file(
+                    outputName,
+                    outputBlob
+                );
+
+
+                /*
+                =================================
+                RESULT TABLE
+                =================================
+                */
+
+                const tr =
+                    document.createElement("tr");
+
+
+                const statusClass =
+                    result === "Compressed"
+                        ? "blue"
+                        : "green";
+
+
+                tr.innerHTML = `
+                    <td>${escapeHtml(file.name)}</td>
+                    <td>${kb(file.size)}</td>
+                    <td>${kb(outputBlob.size)}</td>
+                    <td class="${statusClass}">
+                        ${result}
+                    </td>
+                `;
+
+
+                resultBody.appendChild(tr);
+
+
+                processed++;
+
+
+                const percent =
+                    Math.round(
+                        (
+                            processed /
+                            files.length
+                        ) * 100
+                    );
+
+
+                progressBar.style.width =
+                    percent + "%";
+
+
+                statusText.textContent =
+                    `Processing ${processed} / ${files.length}`;
+
+
+                /*
+                    Give browser time to update UI.
+                */
+
+                await new Promise(
+                    resolve =>
+                        setTimeout(
+                            resolve,
+                            10
+                        )
+                );
+
+            }
+            catch (error) {
+
+                console.error(
+                    file.name,
+                    error
+                );
+
+
+                const tr =
+                    document.createElement("tr");
+
+
+                tr.innerHTML = `
+                    <td>${escapeHtml(file.name)}</td>
+                    <td>${kb(file.size)}</td>
+                    <td>-</td>
+                    <td class="red">
+                        Error
+                    </td>
+                `;
+
+
+                resultBody.appendChild(tr);
+
+            }
+
+        }
+
+
+        progressBar.style.width =
+            "100%";
+
+
+        statusText.textContent =
+            `${processed} images ready for download.`;
+
+
+        downloadBtn.disabled =
+            false;
+
+    }
+);
+
+
+/* =========================================
+   DOWNLOAD ZIP
+========================================= */
+
+downloadBtn.addEventListener(
+    "click",
+    async function () {
+
+        if (!zip) {
+
+            return;
+
+        }
+
+
+        downloadBtn.disabled =
+            true;
+
+
+        statusText.textContent =
+            "Creating ZIP...";
+
+
+        try {
+
+            const blob =
+                await zip.generateAsync({
+                    type: "blob"
+                });
+
+
+            const url =
+                URL.createObjectURL(blob);
+
+
+            const a =
+                document.createElement("a");
+
+
+            a.href =
+                url;
+
+            a.download =
+                "compressed_images.zip";
+
+
+            document.body.appendChild(a);
+
+            a.click();
+
+            document.body.removeChild(a);
+
+
+            URL.revokeObjectURL(url);
+
+
+            statusText.textContent =
+                "ZIP downloaded successfully.";
+
+        }
+        catch (error) {
+
+            console.error(error);
+
+            statusText.textContent =
+                "ZIP creation failed.";
+
+        }
+
+
+        downloadBtn.disabled =
+            false;
+
+    }
+);
+
+
+/* =========================================
+   HTML ESCAPE
+========================================= */
+
+function escapeHtml(value) {
+
+    return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+
+}
