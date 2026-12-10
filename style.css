@@ -236,7 +236,7 @@
 /*Login Section*/
 .login-section {
 
-    display: none;
+    display: flex;
 
     position: fixed;
 
@@ -364,7 +364,7 @@
 /* home section*/
 .homepage-section {
 
-    display: flex;
+    display: none;
 
     align-items: center;
 
@@ -1509,7 +1509,11 @@ th {
 
     .search-bar input {
 
+        width: 100%;
+
         color: black;
+
+        padding: 0px 20px 0px 0px;
     }
 
     .search-bar input::placeholder {
@@ -1527,7 +1531,6 @@ th {
         width: 100%;
     }
 
-    .homepage-container {}
 
     /* hompage section */
     .homepage-container img {
