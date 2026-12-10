@@ -1464,51 +1464,48 @@ th {
         justify-content: space-evenly;
 
         position: absolute;
+        
+        padding: 80px 10px 0px 20px;
 
-        flex-wrap: nowrap;
+        left: 0px;
 
-        left: -700px;
+        top: 0px;
+
+        width: 80%;
+
+        bottom: 0px;
 
         height: 100%;
 
-        width: 350px;
-
         background: white;
-
-        z-index: 10;
 
         transition: all 0.3s linear;
     }
 
     .nav-container {
 
-        height: 100%;
-
-        margin-top: 50px;
+        display: flex;
 
         flex-direction: column;
 
-        justify-content: space-evenly;
+        justify-content: space-between;
+
+        height: 80%;
+
+        width: 100%;
+
+        padding: 30px;
     }
 
     .nav-container a {
 
         color: black;
+
     }
 
     .search-bar {
 
-        align-self: center;
-
-        position: absolute;
-
-        top: 20px;
-
-        right: 5px;
-
-        width: 80%;
-
-        background: white;
+        width: 100%;
 
         box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 
