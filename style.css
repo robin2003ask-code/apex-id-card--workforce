@@ -236,7 +236,7 @@
 /*Login Section*/
 .login-section {
 
-    display: flex;
+    display: none;
 
     position: fixed;
 
@@ -364,7 +364,7 @@
 /* home section*/
 .homepage-section {
 
-    display: none;
+    display: flex;
 
     align-items: center;
 
@@ -1423,7 +1423,7 @@ th {
 
         display: block;
 
-        position: absolute;
+        position: fixed;
 
         top: 25px;
 
@@ -1443,13 +1443,13 @@ th {
 
     .mobile-open-menu {
 
-        display: block;
+        display: none;
 
     }
 
     .mobile-close-nav {
 
-        display: none;
+        display: block;
 
     }
 
@@ -1459,13 +1459,15 @@ th {
 
         flex-direction: column;
 
+        flex-wrap: nowrap;
+
         align-items: start;
 
         justify-content: space-evenly;
 
         position: fixed;
         
-        padding: 80px 10px 0px 20px;
+        padding: 80px 20px 20px 20px;
 
         left: 0px;
 
@@ -1475,15 +1477,12 @@ th {
 
         height: 100vh;
 
-        bottom: 0px;
-
         background: white;
 
         transition: all 0.3s linear;
     }
 
     .nav-container {
-
 
         display: flex;
 
@@ -1492,8 +1491,6 @@ th {
         justify-content: space-between;
 
         width: 100%;
-
-        padding: 30px;
     }
 
     .nav-container a {
