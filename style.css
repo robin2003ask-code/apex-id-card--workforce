@@ -1475,14 +1475,12 @@ th {
 
         z-index: 10;
 
-        gap: 40px;
-
         transition: all 0.3s linear;
     }
 
     .nav-container {
 
-        margin-top: 20px;
+        margin-top: 50px;
 
         flex-direction: column;
     }
