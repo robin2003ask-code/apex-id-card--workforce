@@ -1463,7 +1463,7 @@ th {
 
         justify-content: space-evenly;
 
-        position: absolute;
+        position: fixed;
         
         padding: 80px 10px 0px 20px;
 
@@ -1473,9 +1473,9 @@ th {
 
         width: 80%;
 
-        bottom: 0px;
+        height: 100vh4;
 
-        height: 100%;
+        bottom: 0px;
 
         background: white;
 
@@ -1484,13 +1484,12 @@ th {
 
     .nav-container {
 
+
         display: flex;
 
         flex-direction: column;
 
         justify-content: space-between;
-
-        height: 80%;
 
         width: 100%;
 
