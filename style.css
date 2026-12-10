@@ -1580,6 +1580,11 @@ th {
         display: none;
     }
 
+    .navbar .theme-change {
+
+        display: none;
+    }
+
     .homepage-section {
 
         width: 100%;
