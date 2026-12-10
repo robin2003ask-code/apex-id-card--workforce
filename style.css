@@ -8,14 +8,14 @@
 }
 
 
-
 /* Nav Bar */
+
 
 .navbar {
 
     position: sticky;
 
-    top:0;
+    top: 0;
 
     z-index: 6;
 
@@ -138,7 +138,7 @@
 
     border-radius: 30px;
 
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .nav-container a:hover {
@@ -362,15 +362,15 @@
 
 
 /* home section*/
-.homepage-section{
+.homepage-section {
 
-    display: flex;
+    display: none;
 
     align-items: center;
 
     top: 0px;
 
-    left: -4500px;
+    left: 0px;
 
     padding: 20px;
 
@@ -382,13 +382,15 @@
 
     overflow-y: auto;
 
-    scrollbar-width:thin;
+    scrollbar-width: thin;
 
     transition: all 0.9s ease;
 
+    justify-content: center;
+
 }
 
-.homepage-container{
+.homepage-container {
 
     position: absolute;
 
@@ -398,18 +400,19 @@
 
     flex-wrap: wrap;
 
-    justify-content: space-evenly;
+    justify-content: space-around;
 
     align-items: center;
 
-    gap: 50px;
+    gap: 20px;
 
-    padding-top: 10px;
+    padding: 10px 10px;
 
     overflow-y: auto;
-    
+
 }
-.homepage-section img{
+
+.homepage-section img {
 
     border-radius: 10px;
 
@@ -418,7 +421,7 @@
     height: ;
 }
 
-.homepage-section img:hover{
+.homepage-section img:hover {
 
     transform: scale(1.2);
 }
@@ -427,7 +430,7 @@
 
 .idCardPage {
 
-    display: flex;
+    display: none;
 
     flex-direction: column;
 
@@ -447,7 +450,7 @@
 
     position: relative;
 
-    top: -600px;
+    top: 0px;
 
     transition: all 0.5s linear;
 
@@ -539,7 +542,7 @@
 
     position: relative;
 
-    top: -600px;
+    top: 0px;
 
     transition: all 0.5s linear;
 }
@@ -565,7 +568,7 @@
 
     position: absolute;
 
-    top: -600px;
+    top: 138px;
 
     left: 20px;
 
@@ -580,11 +583,11 @@
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 }
 
-.adress-color-opIcon:hover{
+.adress-color-opIcon:hover {
 
     transform: scale(1);
 
-    
+
 }
 
 /*idCard Menu -section*/
@@ -784,7 +787,7 @@
 
 }
 
-.idCardPage2Btn img{
+.idCardPage2Btn img {
 
     height: 35px;
 
@@ -795,7 +798,7 @@
     padding: 5px;
 }
 
-.idCardPage2Btn img:hover{
+.idCardPage2Btn img:hover {
 
     box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
 }
@@ -1222,7 +1225,7 @@
 
 .kb-reducer-container {
 
-    display: block;
+    display: none;
 
     width: 100%;
 
@@ -1240,7 +1243,7 @@
 
     position: absolute;
 
-    top: -600px;
+    top: 100px;
 
     transition: all 0.5s linear;
 }
@@ -1365,78 +1368,7 @@ th {
 
 @media screen and (max-width: 900px) {
 
-    .navbar{
 
-        
-        display: flex;
-
-        flex-direction: column;
-
-        flex-wrap: wrap;
-
-        width: 100%;
-
-        height: 100%;
-
-        background: white;
-
-        
-        
-
-    }
-
-    .nav-container{
-
-        display: flex;
-
-        flex-direction: column;
-
-        position: absolute;
-
-        top: 0px;
-
-        left: 0px;
-
-        border-radius: 0px;
-
-        width: 200px;
-
-        background: white;
-
-        padding: 20px;
-
-        height: ;
-
-    }
-
-    .nav-container a{
-
-        color: #000;
-    }
-
-    #profile-logo{
-
-        display: none;
-    }
-
-    .search-bar{
-
-        width: 80% auto;
-        
-    }
-
-    .theme-change{
-
-        display: none;
-    }
-
-    .homepage-container{
-
-        display: flex;
-
-        justify-content: space-evenly;
-
-    }
 
 
 
@@ -1480,45 +1412,133 @@ th {
     }
 }
 
+.mobile-nav-btn {
+
+    display: none;
+}
+
 @media screen and (max-width: 600px) {
 
+    .mobile-nav-btn {
 
-    .panel {
-        height: auto;
-        min-height: 280px;
-        padding: 12px;
+        display: block;
+
+        position: absolute;
+
+        top: 25px;
+
+        left: 15px;
+
+        padding: 5;
+
+        z-index: 15;
+
+        background: white;
+
+        border-radius: 30px;
+
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+
     }
 
-    .upload {
-        max-width: 100%;
+    .mobile-open-menu {
+
+        display: block;
+
     }
 
-    .status {
-        max-width: 100%;
-        overflow-wrap: anywhere;
+    .mobile-close-nav {
+
+        display: none;
+
     }
 
-    .form-container {
-        width: calc(100vw - 32px);
-        max-width: 400px;
-    }
+    .navbar {
 
-    .menu-inside {
-        top: 64px;
-        right: 8px;
-        width: calc(100vw - 16px);
-        padding: 8px;
-    }
+        display: flex;
 
-    .btn-container {
         flex-direction: column;
-        align-items: center;
-        margin: 24px auto;
-        gap: 14px;
+
+        align-items: start;
+
+        justify-content: space-around;
+
+        position: absolute;
+
+        left: -700px;
+
+        height: 100%;
+
+        width: 350px;
+
+        background: white;
+
+        z-index: 10;
+
+        gap: 40px;
+
+        transition: all 0.3s linear;
     }
 
-    .btn-container button {
-        width: 100%;
-        max-width: 340px;
+    .nav-container {
+
+        margin-top: 20px;
+
+        flex-direction: column;
     }
+
+    .nav-container a {
+
+        color: black;
+    }
+
+    .search-bar {
+
+        align-self: center;
+
+        position: absolute;
+
+        top: 20px;
+
+        right: 5px;
+
+        width: 80%;
+
+        background: white;
+
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+    }
+
+    .search-bar input {
+
+        color: black;
+    }
+
+    .search-bar input::placeholder {
+
+        color: black;
+    }
+
+    .navbar .profile-logo {
+
+        display: none;
+    }
+
+    .homepage-section {
+
+        width: 100%;
+    }
+
+    .homepage-container {}
+
+    /* hompage section */
+    .homepage-container img {
+
+        width: 100%;
+    }
+
+    /* IdCard Section */
+
+    .
 }

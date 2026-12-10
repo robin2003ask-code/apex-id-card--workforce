@@ -33,7 +33,7 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
                     loginSection.style.display = "none";
                     navBar.style.display = "flex";
-                    homepageSection.style = "left: 0px";
+                    homepageSection.style = "display: flex";
                     navHome.style = "background: black; color: white";
                     lightTheme.style = "background: white";
                     //round1.style.display = "none";
@@ -63,6 +63,25 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
     }
 
 
+})
+
+// Mobile Screen 
+const mobileNavContainer = document.querySelector(".mobile-nav-btn");
+const openMenu = document.querySelector(".mobile-open-menu");
+const closeMenu = document.querySelector(".mobile-close-nav");
+
+openMenu.addEventListener("click",()=>{
+
+    navBar.style = "left: 0px";
+    closeMenu.style.display = "block";
+    openMenu.style.display = "none";
+})
+
+closeMenu.addEventListener("click",()=>{
+
+    navBar.style = "left: -700px";
+    closeMenu.style.display = "none";
+    openMenu.style.display = "block";
 })
 
 const body = document.querySelector("body");
@@ -100,7 +119,7 @@ const navHome = document.querySelector(".home");
 
 navHome.addEventListener("click", () => {
 
-    homepageSection.style = "left: 0px";
+    homepageSection.style = "display: flex";
 
     navHome.style = "background: black ; color: white";
     navIdCard.style = "background: ; color: ";
@@ -108,36 +127,37 @@ navHome.addEventListener("click", () => {
     navAppllication.style = "background: ; color: ";
     navAbout.style = "background: ; color: ";
 
-    inputSection.style = "top: -600px";
-    idCardPageBtnSection.style = "top: -600px";
-    idCardMenuOpenIcon.style = "top: -600px";
+    idCardPage.style.display = "none";
     idCardMenu.style = "left: -600px";
-    kbReducerContainer.style = "top : -600px";
+    kbReducerContainer.style.display = "none";
 })
 
 const navIdCard = document.querySelector(".idCard");
 
 navIdCard.addEventListener("click", () => {
 
-    homepageSection.style = "left: -4500px";
+    if(window.innerWidth <600){
+        navBar.style.display = "none";
+        closeMenu.style.display = "none";
+    }
+
+    homepageSection.style = "display: none";
 
     navIdCard.style = "background: black; color: white";
     navHome.style = "background: ; color: ;";
     navKbReducer.style = "background: ; color: ";
     navAppllication.style = "background: ; color: ";
     navAbout.style = "background: ; color: ";
-
-    inputSection.style = "top: 50px";
-    idCardPageBtnSection.style = "top: 100px"
-    idCardMenuOpenIcon.style = "top: 138px";
-    kbReducerContainer.style = "top : -600px";
+    
+    idCardPage.style.display = "flex";
+    kbReducerContainer.style.display = "none";
 })
 
 const navKbReducer = document.querySelector(".kbReducer");
 
 navKbReducer.addEventListener("click", () => {
 
-    homepageSection.style = "left: -4500px";
+    homepageSection.style = "display: none";
 
     navKbReducer.style = "background: black; color: white";
     navIdCard.style = "background: ; color: ";
@@ -145,11 +165,9 @@ navKbReducer.addEventListener("click", () => {
     navAppllication.style = "background: ; color: ";
     navAbout.style = "background: ; color: ";
 
-    inputSection.style = "top: -600px";
-    idCardPageBtnSection.style = "top: -600px";
-    idCardMenuOpenIcon.style = "top: -600px";
+    idCardPage.style.display = "none";
     idCardMenu.style = "left: -600px";
-    kbReducerContainer.style = "top : 100px";
+    kbReducerContainer.style.display = "block";
 })
 
 const navAppllication = document.querySelector(".appllication");
@@ -158,7 +176,7 @@ navAppllication.addEventListener("click", () => {
 
     alert("This feature will be available soon");
 
-    homepageSection.style = "left: -4500px";
+    homepageSection.style = "display: none";
 
     navAppllication.style = "background: black; color: white";
     navKbReducer.style = "background: ; color: ";
@@ -166,11 +184,9 @@ navAppllication.addEventListener("click", () => {
     navHome.style = "background: none; color: ";
     navAbout.style = "background: ; color: ";
 
-    inputSection.style = "top: -600px";
-    idCardPageBtnSection.style = "top: -600px";
-    idCardMenuOpenIcon.style = "top: -600px";
+    idCardPage.style.display = "none";
     idCardMenu.style = "left: -600px";
-    kbReducerContainer.style = "top : -600px";
+    kbReducerContainer.style.display = "none";
 })
 
 const navAbout = document.querySelector(".about");
@@ -178,7 +194,7 @@ const navAbout = document.querySelector(".about");
 navAbout.addEventListener("click", () => {
     alert("This feature will be available soon");
 
-    homepageSection.style = "left: -4500px";
+    homepageSection.style = "display: none";
 
     navAbout.style = "background: black; color: white";
     navAppllication.style = "background: ; color: ";
@@ -186,18 +202,16 @@ navAbout.addEventListener("click", () => {
     navIdCard.style = "background: ; color: ";
     navHome.style = "background: none; color: ";
 
-    inputSection.style = "top: -600px";
-    idCardPageBtnSection.style = "top: -600px";
-    idCardMenuOpenIcon.style = "top: -600px";
+    idCardPage.style.display = "none";
     idCardMenu.style = "left: -600px";
-    kbReducerContainer.style = "top : -600px";
+    kbReducerContainer.style.display = "none";
 })
 
 const navLogoff = document.querySelector(".logoff");
 
 navLogoff.addEventListener("click", () => {
 
-    homepageSection.style = "left: -4500px";
+    homepageSection.style = "display: none";
 
     darkTheme.style = "background: ;";
 
@@ -207,15 +221,13 @@ navLogoff.addEventListener("click", () => {
     navIdCard.style = "background: ; color: ";
     navHome.style = "background: none; color: ";
 
-    inputSection.style = "top: -600px";
-    idCardPageBtnSection.style = "top: -600px";
-    idCardMenuOpenIcon.style = "top: -600px";
+    idCardPage.style.display = "none";
     idCardMenu.style = "left: -600px";
 
     loginSection.style.display = "flex";
 
     navBar.style.display = "none";
-    kbReducerContainer.style = "top : -600px";
+    kbReducerContainer.style.display = "none";
 
     userName.value = "";
     password.value = "";
