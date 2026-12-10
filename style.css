@@ -1443,13 +1443,13 @@ th {
 
     .mobile-open-menu {
 
-        display: none;
+        display: block;
 
     }
 
     .mobile-close-nav {
 
-        display: block;
+        display: none;
 
     }
 
@@ -1469,7 +1469,7 @@ th {
         
         padding: 80px 20px 20px 20px;
 
-        left: 0px;
+        left: -600px;
 
         top: 0px;
 
