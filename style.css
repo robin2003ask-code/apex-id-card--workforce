@@ -434,6 +434,8 @@
 
     flex-direction: column;
 
+    flex-wrap: wrap;
+
     padding: 20px;
 
     margin: 30px;
@@ -445,6 +447,8 @@
     display: flex;
 
     justify-content: space-evenly;
+
+    flex-wrap: wrap;
 
     padding: 20px;
 
@@ -533,6 +537,8 @@
     margin: 40px;
 
     display: flex;
+
+    flex-wrap: wrap;
 
     align-self: center;
 
@@ -1419,9 +1425,57 @@ th {
 
 @media screen and (max-width: 600px) {
 
+
+    .login-section{
+
+        background: rgb(3, 3, 42);
+
+        height: 100%;
+    }
+
+    .login-container{
+
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        align-items: center;
+
+        background: none;
+
+        box-shadow: none;
+
+        padding: 0px;
+
+        width: 100%;
+    }
+
+    .vide-section{
+
+        display: none;
+    }
+
+    .loginform{
+
+        padding: 0px;
+
+        width: 100%;
+    }
+    
+    .loginform h1{
+
+        font-size: 65px;
+
+        color: white;
+    }
+
+
+/* main page*/
     .mobile-nav-btn {
 
-        display: block;
+        display: none;
 
         position: fixed;
 
@@ -1469,7 +1523,7 @@ th {
         
         padding: 80px 20px 20px 20px;
 
-        left: -600px;
+        left: -700px;
 
         top: 0px;
 
@@ -1540,5 +1594,51 @@ th {
 
     /* IdCard Section */
 
-    .
+    .idCardPage{
+
+        display: none;
+
+        margin: 0px;
+
+        padding: 50px 10px 0px 10px;
+
+    
+    }
+
+    .adress-color-opIcon{
+
+        display: none;
+    }
+
+    .idCardMenu{
+
+        display: none;
+        
+        left: 0px;
+    }
+
+    .input-section{
+
+        margin: 0px;
+
+        padding: 50px 0px 0px 0px;
+
+        width: 100%;
+
+        display: flex;
+
+        justify-content: space-evenly;
+    }
+
+    .idCardPage-btn-section{
+
+        display: flex;
+
+        margin: 0px;
+
+        justify-content: space-evenly;
+    }
+
+
 }
+

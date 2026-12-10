@@ -31,6 +31,10 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
                 setTimeout(() => {
 
+                    if (window.innerWidth < 600) {
+                        mobileNavContainer.style.display = "block";
+                    }
+
                     loginSection.style.display = "none";
                     navBar.style.display = "flex";
                     homepageSection.style = "display: flex";
@@ -44,15 +48,31 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
             else {
 
-                loginHeading.innerHTML = "Invaid Password";
-                userName.value = "";
+                if (window.innerWidth < 600) {
+
+                    alert("Invalid Password");
+                    userName.value = "";
+                }
+
+                else {
+                    loginHeading.innerHTML = "Invaid Password";
+                    userName.value = "";
+                }
             }
 
         }
 
         else {
 
-            loginHeading.innerHTML = "Invalid UserName";
+            if(window.innerWidth < 600) {
+                alert("Invalid UserName");
+                    
+            }
+
+            else {
+                loginHeading.innerHTML = "Invalid UserName";
+                userName.value = "";
+            }
         }
 
     }
@@ -70,14 +90,14 @@ const mobileNavContainer = document.querySelector(".mobile-nav-btn");
 const openMenu = document.querySelector(".mobile-open-menu");
 const closeMenu = document.querySelector(".mobile-close-nav");
 
-openMenu.addEventListener("click",()=>{
+openMenu.addEventListener("click", () => {
 
     navBar.style = "left: 0px";
     closeMenu.style.display = "block";
     openMenu.style.display = "none";
 })
 
-closeMenu.addEventListener("click",()=>{
+closeMenu.addEventListener("click", () => {
 
     navBar.style = "left: -700px";
     closeMenu.style.display = "none";
@@ -119,6 +139,12 @@ const navHome = document.querySelector(".home");
 
 navHome.addEventListener("click", () => {
 
+    if (window.innerWidth < 600) {
+        navBar.style.display = "none";
+        closeMenu.style.display = "none";
+        openMenu.style.display = "flex";
+    }
+
     homepageSection.style = "display: flex";
 
     navHome.style = "background: black ; color: white";
@@ -136,9 +162,10 @@ const navIdCard = document.querySelector(".idCard");
 
 navIdCard.addEventListener("click", () => {
 
-    if(window.innerWidth <600){
+    if (window.innerWidth < 600) {
         navBar.style.display = "none";
         closeMenu.style.display = "none";
+        openMenu.style.display = "block";
     }
 
     homepageSection.style = "display: none";
@@ -148,7 +175,7 @@ navIdCard.addEventListener("click", () => {
     navKbReducer.style = "background: ; color: ";
     navAppllication.style = "background: ; color: ";
     navAbout.style = "background: ; color: ";
-    
+
     idCardPage.style.display = "flex";
     kbReducerContainer.style.display = "none";
 })
@@ -156,6 +183,12 @@ navIdCard.addEventListener("click", () => {
 const navKbReducer = document.querySelector(".kbReducer");
 
 navKbReducer.addEventListener("click", () => {
+
+    if (window.innerWidth < 600) {
+        navBar.style.display = "none";
+        closeMenu.style.display = "none";
+        openMenu.style.display = "block";
+    }
 
     homepageSection.style = "display: none";
 
@@ -210,6 +243,13 @@ navAbout.addEventListener("click", () => {
 const navLogoff = document.querySelector(".logoff");
 
 navLogoff.addEventListener("click", () => {
+
+    if (window.innerWidth < 600) {
+        mobileNavContainer.style.display = "none";
+        loginHeading.innerHTML = "Hello!";
+    }
+
+    loginHeading.innerHTML = "Hello!";
 
     homepageSection.style = "display: none";
 
@@ -520,6 +560,11 @@ generateBtn.addEventListener("click", function () {
     }
 
     // Hide input page
+    if (window.innerWidth < 600) {
+        navBar.style.display = "none";
+        closeMenu.style.display = "none";
+        openMenu.style.display = "none";
+    }
 
     navBar.style = "display : none";
     idCardPage.style.display = "none";
@@ -895,6 +940,12 @@ closeBar.addEventListener("click", function () {
 
     cardsContainer.classList.remove("active");
 
+    if (window.innerWidth < 600) {
+        navBar.style.display = "none";
+        closeMenu.style.display = "none";
+        openMenu.style.display = "block";
+    }
+
     idCardPage.style.display = "flex";
     idCardPage2.style.display = "none";
 
@@ -903,6 +954,12 @@ closeBar.addEventListener("click", function () {
 });
 
 backBtn.addEventListener("click", function () {
+
+    if (window.innerWidth < 600) {
+        navBar.style.display = "none";
+        closeMenu.style.display = "none";
+        openMenu.style.display = "block";
+    }
 
     idCardPage.style.display = "flex";
     idCardPage2.style.display = "none";
