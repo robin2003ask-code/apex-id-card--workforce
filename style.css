@@ -1465,13 +1465,9 @@ th {
         padding: 0px;
 
         width: 100%;
-
-        box-shadow: rgba(8, 44, 141, 0.144) 0px 5px 0px 0px inset;
-
-        border-radius: 30px;
     }
-
-    .loginform h1 {
+    
+    .loginform h1{
 
         font-size: 65px;
 
@@ -1513,17 +1509,15 @@ th {
 
         align-items: start;
 
-        justify-content: space-evenly;
+        justify-content: space-around;
 
         position: fixed;
-
-        padding: 20px 20px 20px 20px auto;
+        
+        padding: 80px 20px 20px 20px;
 
         left: -700px;
 
         top: 0px;
-
-        gap: 20px;
 
         width: 80%;
 
@@ -1541,12 +1535,9 @@ th {
 
         flex-direction: column;
 
-        flex-wrap: nowrap;
-
-        justify-content: space-around;
+        justify-content: space-between;
 
         width: 100%;
-
     }
 
     .nav-container a {

@@ -92,15 +92,7 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 // Mobile Screen 
 const mobileNavContainer = document.querySelector(".mobile-nav-btn");
 const openMenu = document.querySelector(".mobile-open-menu");
-
-loadingOverlay.addEventListener("click", () => {
-    if (window.innerWidth < 600) {
-        navBar.style = "left: -700px";
-        loadingOverlay.style.display = "none";
-        openMenu.style.display = "block";
-
-    }
-})
+const closeMenu = document.querySelector(".mobile-close-nav");
 
 openMenu.addEventListener("click", () => {
 
