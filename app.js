@@ -1,4 +1,6 @@
 const loadingOverlay = document.querySelector(".loding");
+const waitStatus = document.querySelector(".wait-status");
+const round1 = document.querySelector(".round1");
 //login Select
 
 const loginSection = document.querySelector(".login-section");
@@ -88,21 +90,24 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 // Mobile Screen 
 const mobileNavContainer = document.querySelector(".mobile-nav-btn");
 const openMenu = document.querySelector(".mobile-open-menu");
-const closeMenu = document.querySelector(".mobile-close-nav");
+
+loadingOverlay.addEventListener("click",()=>{
+    if (window.innerWidth < 600) {
+        navBar.style = "left: -700px";
+        loadingOverlay.style.display = "none";
+        
+    }
+})
 
 openMenu.addEventListener("click", () => {
 
     navBar.style = "left: 0px";
-    closeMenu.style.display = "block";
     openMenu.style.display = "none";
+    loadingOverlay.style.display = "block";
+    waitStatus.style.display = "none";
+    round1.style.display = "none";
 })
 
-closeMenu.addEventListener("click", () => {
-
-    navBar.style = "left: -700px";
-    closeMenu.style.display = "none";
-    openMenu.style.display = "block";
-})
 
 const body = document.querySelector("body");
 
