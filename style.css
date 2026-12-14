@@ -17,7 +17,7 @@
 
     top: 0;
 
-    z-index: 6;
+    z-index: 60;
 
     display: none;
 
@@ -1418,6 +1418,8 @@ th {
     }
 }
 
+
+
 .mobile-nav-btn {
 
     display: none;
@@ -1426,14 +1428,14 @@ th {
 @media screen and (max-width: 600px) {
 
 
-    .login-section{
+    .login-section {
 
-        background: rgb(3, 3, 42);
+        background: linear-gradient(to bottom, dodgerblue, rgb(9, 9, 49));
 
         height: 100%;
     }
 
-    .login-container{
+    .login-container {
 
         display: flex;
 
@@ -1450,21 +1452,28 @@ th {
         padding: 0px;
 
         width: 100%;
+
     }
 
-    .vide-section{
+    .vide-section {
 
         display: none;
     }
 
-    .loginform{
+    .loginform {
 
         padding: 0px;
 
         width: 100%;
+
+
+
+        box-shadow: rgba(8, 44, 141, 0.144) 0px 5px 0px 0px inset;
+
+        border-radius: 30px;
     }
-    
-    .loginform h1{
+
+    .loginform h1 {
 
         font-size: 65px;
 
@@ -1472,7 +1481,7 @@ th {
     }
 
 
-/* main page*/
+    /* main page*/
     .mobile-nav-btn {
 
         display: none;
@@ -1520,12 +1529,14 @@ th {
         justify-content: space-evenly;
 
         position: fixed;
-        
-        padding: 80px 20px 20px 20px;
+
+        padding: 10px 20px 20px 20px;
 
         left: -700px;
 
         top: 0px;
+
+        gap: 0px;
 
         width: 80%;
 
@@ -1534,6 +1545,7 @@ th {
         background: white;
 
         transition: all 0.3s linear;
+
     }
 
     .nav-container {
@@ -1542,9 +1554,16 @@ th {
 
         flex-direction: column;
 
-        justify-content: space-between;
+        flex-wrap: nowrap;
 
-        width: 100%;
+        justify-content: space-around;
+
+        width: 100%;    
+
+        gap: 50px;
+
+        padding: 10px 0px 0px 10px;
+
     }
 
     .nav-container a {
@@ -1582,7 +1601,7 @@ th {
 
     .navbar .theme-change {
 
-        display: none;
+        display: block;
     }
 
     .homepage-section {
@@ -1590,6 +1609,12 @@ th {
         width: 100%;
     }
 
+    .loding{
+
+        background: white;
+
+        opacity: 30%;
+    }
 
     /* hompage section */
     .homepage-container img {
@@ -1599,7 +1624,7 @@ th {
 
     /* IdCard Section */
 
-    .idCardPage{
+    .idCardPage {
 
         display: none;
 
@@ -1607,22 +1632,22 @@ th {
 
         padding: 50px 10px 0px 10px;
 
-    
+
     }
 
-    .adress-color-opIcon{
+    .adress-color-opIcon {
 
         display: none;
     }
 
-    .idCardMenu{
+    .idCardMenu {
 
         display: none;
-        
+
         left: 0px;
     }
 
-    .input-section{
+    .input-section {
 
         margin: 0px;
 
@@ -1635,7 +1660,7 @@ th {
         justify-content: space-evenly;
     }
 
-    .idCardPage-btn-section{
+    .idCardPage-btn-section {
 
         display: flex;
 
@@ -1644,6 +1669,17 @@ th {
         justify-content: space-evenly;
     }
 
+    /* Keep the A4 artwork at its original print dimensions. */
+    .cards-container {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .a4-page {
+        flex: 0 0 210mm;
+    }
+
 
 }
-
