@@ -1,4 +1,6 @@
 const loadingOverlay = document.querySelector(".loding");
+const waitStatus = document.querySelector(".wait-status");
+const round1 = document.querySelector(".round1");
 //login Select
 
 const loginSection = document.querySelector(".login-section");
@@ -33,6 +35,8 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
                     if (window.innerWidth < 600) {
                         mobileNavContainer.style.display = "block";
+
+                        openMenu.style.display = "block";
                     }
 
                     loginSection.style.display = "none";
@@ -64,9 +68,9 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
         else {
 
-            if(window.innerWidth < 600) {
+            if (window.innerWidth < 600) {
                 alert("Invalid UserName");
-                    
+
             }
 
             else {
@@ -88,21 +92,25 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 // Mobile Screen 
 const mobileNavContainer = document.querySelector(".mobile-nav-btn");
 const openMenu = document.querySelector(".mobile-open-menu");
-const closeMenu = document.querySelector(".mobile-close-nav");
+
+loadingOverlay.addEventListener("click", () => {
+    if (window.innerWidth < 600) {
+        navBar.style = "left: -700px";
+        loadingOverlay.style.display = "none";
+        openMenu.style.display = "block";
+
+    }
+})
 
 openMenu.addEventListener("click", () => {
 
     navBar.style = "left: 0px";
-    closeMenu.style.display = "block";
     openMenu.style.display = "none";
+    loadingOverlay.style.display = "block";
+    waitStatus.style.display = "none";
+    round1.style.display = "none";
 })
 
-closeMenu.addEventListener("click", () => {
-
-    navBar.style = "left: -700px";
-    closeMenu.style.display = "none";
-    openMenu.style.display = "block";
-})
 
 const body = document.querySelector("body");
 
@@ -141,8 +149,9 @@ navHome.addEventListener("click", () => {
 
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "flex";
+
+        loadingOverlay.style.display = "none";
     }
 
     homepageSection.style = "display: flex";
@@ -164,8 +173,9 @@ navIdCard.addEventListener("click", () => {
 
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "block";
+
+        loadingOverlay.style.display = "none";
     }
 
     homepageSection.style = "display: none";
@@ -186,8 +196,9 @@ navKbReducer.addEventListener("click", () => {
 
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "block";
+
+        loadingOverlay.style.display = "none";
     }
 
     homepageSection.style = "display: none";
@@ -207,6 +218,7 @@ const navAppllication = document.querySelector(".appllication");
 
 navAppllication.addEventListener("click", () => {
 
+
     alert("This feature will be available soon");
 
     homepageSection.style = "display: none";
@@ -225,6 +237,8 @@ navAppllication.addEventListener("click", () => {
 const navAbout = document.querySelector(".about");
 
 navAbout.addEventListener("click", () => {
+
+
     alert("This feature will be available soon");
 
     homepageSection.style = "display: none";
@@ -245,8 +259,14 @@ const navLogoff = document.querySelector(".logoff");
 navLogoff.addEventListener("click", () => {
 
     if (window.innerWidth < 600) {
-        mobileNavContainer.style.display = "none";
+
         loginHeading.innerHTML = "Hello!";
+
+        mobileNavContainer.style.display = "none";
+
+        navBar.style = "left: -700px";
+
+        loadingOverlay.style.display = "none";
     }
 
     loginHeading.innerHTML = "Hello!";
@@ -562,7 +582,6 @@ generateBtn.addEventListener("click", function () {
     // Hide input page
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "none";
     }
 
@@ -942,7 +961,6 @@ closeBar.addEventListener("click", function () {
 
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "block";
     }
 
@@ -957,7 +975,6 @@ backBtn.addEventListener("click", function () {
 
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "block";
     }
 
