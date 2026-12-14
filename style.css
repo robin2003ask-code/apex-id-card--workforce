@@ -1504,17 +1504,6 @@ th {
 
     }
 
-    .mobile-open-menu {
-
-        display: block;
-
-    }
-
-    .mobile-close-nav {
-
-        display: none;
-
-    }
 
     .navbar {
 
@@ -1526,7 +1515,7 @@ th {
 
         align-items: start;
 
-        justify-content: space-evenly;
+        justify-content: space-around;
 
         position: fixed;
 

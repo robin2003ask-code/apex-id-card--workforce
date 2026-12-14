@@ -35,6 +35,7 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
                     if (window.innerWidth < 600) {
                         mobileNavContainer.style.display = "block";
+
                         openMenu.style.display = "block";
                     }
 
@@ -67,9 +68,9 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
         else {
 
-            if(window.innerWidth < 600) {
+            if (window.innerWidth < 600) {
                 alert("Invalid UserName");
-                    
+
             }
 
             else {
@@ -150,6 +151,7 @@ navHome.addEventListener("click", () => {
         navBar.style = "left: -700px";
         
         openMenu.style.display = "block";
+
         loadingOverlay.style.display = "none";
     }
 
@@ -171,8 +173,11 @@ const navIdCard = document.querySelector(".idCard");
 navIdCard.addEventListener("click", () => {
 
     if (window.innerWidth < 600) {
+
         navBar.style = "left: -700px";
         openMenu.style.display = "block";
+
+
         loadingOverlay.style.display = "none";
     }
 
@@ -193,8 +198,10 @@ const navKbReducer = document.querySelector(".kbReducer");
 navKbReducer.addEventListener("click", () => {
 
     if (window.innerWidth < 600) {
+
         navBar.style = "left: -700px";
         openMenu.style.display = "block";
+
         loadingOverlay.style.display = "none";
     }
 
@@ -215,6 +222,7 @@ const navAppllication = document.querySelector(".appllication");
 
 navAppllication.addEventListener("click", () => {
 
+
     alert("This feature will be available soon");
 
     homepageSection.style = "display: none";
@@ -233,6 +241,8 @@ navAppllication.addEventListener("click", () => {
 const navAbout = document.querySelector(".about");
 
 navAbout.addEventListener("click", () => {
+
+
     alert("This feature will be available soon");
 
     homepageSection.style = "display: none";
@@ -253,10 +263,12 @@ const navLogoff = document.querySelector(".logoff");
 navLogoff.addEventListener("click", () => {
 
     if (window.innerWidth < 600) {
-        mobileNavContainer.style.display = "none";
+
         loginHeading.innerHTML = "Hello!";
         navBar.style = "left: -700px";
         openMenu.style.display = "none";
+
+        mobileNavContainer.style.display = "none";
         loadingOverlay.style.display = "none";
     }
 
@@ -573,7 +585,6 @@ generateBtn.addEventListener("click", function () {
     // Hide input page
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "none";
     }
 
@@ -953,7 +964,6 @@ closeBar.addEventListener("click", function () {
 
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "block";
     }
 
@@ -968,7 +978,6 @@ backBtn.addEventListener("click", function () {
 
     if (window.innerWidth < 600) {
         navBar.style.display = "none";
-        closeMenu.style.display = "none";
         openMenu.style.display = "block";
     }
 
