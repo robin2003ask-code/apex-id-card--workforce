@@ -250,7 +250,7 @@
 
     align-items: center;
 
-    background: linear-gradient(to right, rgb(35, 35, 216), rgb(22, 162, 218), rgb(13, 126, 240), rgb(192, 18, 192));
+    background: linear-gradient(to right, #2636D9 , #13B8D5 , #9226C9);
 
 }
 
@@ -266,7 +266,7 @@
 
     width: 950px;
 
-    background: white;
+    background: #FFFFFF;
 
     box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
 
@@ -340,7 +340,7 @@
 
     width: 100%;
 
-    background: rgb(8, 60, 230);
+    background: #1746E8;
 
     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 

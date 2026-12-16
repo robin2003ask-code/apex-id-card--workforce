@@ -25,9 +25,9 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
     if (userName !== "" && password !== "") {
 
 
-        if (userName === "Robin") {
+        if (userName === "Robin" || userName === "Apex" || userName === "apex") {
 
-            if (password === "W14011" || password === "w14011") {
+            if (password === "W14011" || password === "w14011" || password === "Apex@123" || password === "apex@123" ) {
                 loginHeading.style = "transition: 5s"
                 loginHeading.innerHTML = "Success";
 
