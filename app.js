@@ -28,8 +28,9 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
         if (userName === "Robin" || userName === "Apex" || userName === "apex") {
 
             if (password === "W14011" || password === "w14011" || password === "Apex@123" || password === "apex@123" ) {
-                loginHeading.style = "transition: 5s"
-                loginHeading.innerHTML = "Success";
+                
+                alert(" ✅ Success to Login");
+                
 
                 setTimeout(() => {
 
@@ -54,12 +55,12 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
                 if (window.innerWidth < 600) {
 
-                    alert("Invalid Password");
+                    alert("❌ Invaid Password");
                     userName.value = "";
                 }
 
                 else {
-                    loginHeading.innerHTML = "Invaid Password";
+                    alert("❌ Invaid Password");
                     userName.value = "";
                 }
             }
@@ -69,12 +70,12 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
         else {
 
             if (window.innerWidth < 600) {
-                alert("Invalid UserName");
+                alert("❌ Invalid UserName");
 
             }
 
             else {
-                loginHeading.innerHTML = "Invalid UserName";
+                alert("❌ Invalid UserName");
                 userName.value = "";
             }
         }
@@ -83,7 +84,7 @@ const loginBtn = document.querySelector(".loginBtn").addEventListener("click", (
 
     else {
 
-        alert("Enter Your UserName & Password");
+        alert(" Enter Your UserName & Password");
     }
 
 
@@ -209,7 +210,7 @@ navKbReducer.addEventListener("click", () => {
 
     navKbReducer.style = "background: black; color: white";
     navIdCard.style = "background: ; color: ";
-    navHome.style = "background: none; color: ";
+    navHome.style = "background: ; color: ;";
     navAppllication.style = "background: ; color: ";
     navAbout.style = "background: ; color: ";
 
@@ -230,7 +231,7 @@ navAppllication.addEventListener("click", () => {
     navAppllication.style = "background: black; color: white";
     navKbReducer.style = "background: ; color: ";
     navIdCard.style = "background: ; color: ";
-    navHome.style = "background: none; color: ";
+    navHome.style = "background: ; color: ;";
     navAbout.style = "background: ; color: ";
 
     idCardPage.style.display = "none";
@@ -251,7 +252,7 @@ navAbout.addEventListener("click", () => {
     navAppllication.style = "background: ; color: ";
     navKbReducer.style = "background: ; color: ";
     navIdCard.style = "background: ; color: ";
-    navHome.style = "background: none; color: ";
+    navHome.style = "background: ; color: ";
 
     idCardPage.style.display = "none";
     idCardMenu.style = "left: -600px";
